@@ -1,0 +1,2 @@
+# integracaogmailgpt
+automação com integração
